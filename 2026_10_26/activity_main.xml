@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#5F9EA0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvTytul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:textColor="#FAEBD7"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvEtykietaKlucz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Podaj wartość klucza"
+            android:textColor="#FAEBD7"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etKlucz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="14dp"
+            android:inputType="numberSigned"
+            android:textColor="#FAEBD7"
+            android:textColorHint="#B3FAEBD7" />
+
+        <TextView
+            android:id="@+id/tvEtykietaTekst"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Podaj tekst"
+            android:textColor="#FAEBD7"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etTekst"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="14dp"
+            android:gravity="top|start"
+            android:hint="Wpisz tekst do zaszyfrowania"
+            android:inputType="textMultiLine|textCapSentences"
+            android:overScrollMode="ifContentScrolls"
+            android:scrollbars="vertical"
+            android:textColor="#FAEBD7"
+            android:textColorHint="#B3FAEBD7" />
+
+        <Button
+            android:id="@+id/btnSzyfruj"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#ADD8E6"
+            android:text="Zaszyfruj"
+            android:textColor="#000000" />
+
+        <TextView
+            android:id="@+id/tvEtykietaWynik"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tekst zaszyfrowany"
+            android:textColor="#FAEBD7"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvWynik"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="top|start"
+            android:hint="Wynik szyfrowania"
+            android:scrollbars="vertical"
+            android:textColor="#F0F8FF"
+            android:textColorHint="#B3FAEBD7"
+            android:textIsSelectable="true"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnZapisz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#ADD8E6"
+            android:text="Zapisz szyfr w pliku"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+</ScrollView>
