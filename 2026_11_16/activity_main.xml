@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B0C4DE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Grupa: Dane pracownika -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Dane pracownika"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Imię -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Imię"
+                    android:textColor="#000000" />
+
+                <EditText
+                    android:id="@+id/poleImie"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.6"
+                    android:background="#FFFFFF"
+                    android:inputType="textPersonName"
+                    android:padding="8dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <!-- Nazwisko -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Nazwisko"
+                    android:textColor="#000000" />
+
+                <EditText
+                    android:id="@+id/poleNazwisko"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.6"
+                    android:background="#FFFFFF"
+                    android:inputType="textPersonName"
+                    android:padding="8dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <!-- Stanowisko -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Stanowisko"
+                    android:textColor="#000000" />
+
+                <Spinner
+                    android:id="@+id/listaStanowisko"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1.6"
+                    android:background="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Grupa: Generowanie hasła -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Generowanie hasła"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Ile znaków? -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Ile znaków?"
+                    android:textColor="#000000" />
+
+                <EditText
+                    android:id="@+id/poleIleZnakow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.6"
+                    android:background="#FFFFFF"
+                    android:inputType="number"
+                    android:padding="8dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/wyborWielkieLitery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Małe i wielkie litery"
+                android:textColor="#000000" />
+
+            <CheckBox
+                android:id="@+id/wyborCyfry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cyfry"
+                android:textColor="#000000" />
+
+            <CheckBox
+                android:id="@+id/wyborZnakiSpecjalne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Znaki specjalne"
+                android:textColor="#000000" />
+
+            <android.widget.Button
+                android:id="@+id/przyciskGeneruj"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:background="#4682B4"
+                android:paddingHorizontal="24dp"
+                android:text="Generuj hasło"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Przycisk Zatwierdź -->
+        <android.widget.Button
+            android:id="@+id/przyciskZatwierdz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#4682B4"
+            android:text="Zatwierdź"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
